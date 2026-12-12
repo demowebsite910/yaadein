@@ -1,4 +1,4 @@
-// Yaadein workshop configuration
+// Yadein workshop configuration
 // Add your Google Form URL below before publishing.
 const GOOGLE_FORM_URL = "ADD_YOUR_GOOGLE_FORM_URL_HERE";
 

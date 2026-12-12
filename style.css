@@ -75,3 +75,6 @@ footer .insta-link + small{display:block}
 .tote .poster-logo{right:-22px;bottom:28px;transform:rotate(8deg);z-index:3}
 @media(max-width:480px){.tote{padding-top:92px}.tote-handle{height:118px;border-width:10px}.tote-handle--front:before,.tote-handle--front:after{width:10px;left:-10px;bottom:-28px;height:22px}.tote-handle--front:after{left:auto;right:-10px}.tote-body{padding:26px 18px 30px}.tote .poster-logo{right:-10px;bottom:18px}}
 @media(prefers-reduced-motion:reduce){.tote{transition:none}}
+
+/* Location pin above the venue address */
+.venue-pin{display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin-bottom:16px;border:1px solid #c9a66b80;border-radius:50%;color:var(--gold)}
