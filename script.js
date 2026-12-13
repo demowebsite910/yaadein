@@ -1,6 +1,5 @@
 // Yadein workshop configuration
-// Add your Google Form URL below before publishing.
-const GOOGLE_FORM_URL = "ADD_YOUR_GOOGLE_FORM_URL_HERE";
+const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSftCEV4Esfkuejk-q0FUo_gCJYmnxLNozOgv7HsiPMqZmB48A/viewform";
 
 // Countdown targets the start of the workshop (10:00 AM, India Standard Time).
 const workshopDate = new Date("2026-12-27T10:00:00+05:30").getTime();
@@ -41,23 +40,7 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   }
 }
 
-// Registration link: replace the placeholder with the published Google Form URL.
 // Every element with .js-register-link (header, hero, register section) opens the form.
-const registerLinks = document.querySelectorAll(".js-register-link");
-const formLink = document.getElementById("form-link");
-const formNote = document.getElementById("form-note");
-if (GOOGLE_FORM_URL.startsWith("https://")) {
-  registerLinks.forEach(link => { link.href = GOOGLE_FORM_URL; });
-  formNote.textContent = "After submitting the form, follow the organiser's payment instructions.";
-} else {
-  // No form yet: header/hero buttons scroll to the registration steps instead.
-  registerLinks.forEach(link => {
-    if (link === formLink) return;
-    link.removeAttribute("target");
-    link.href = "#register";
-  });
-  formLink.addEventListener("click", (event) => {
-    event.preventDefault();
-    alert("The registration form link will be available soon. Please contact the organiser for registration.");
-  });
-}
+document.querySelectorAll(".js-register-link").forEach(link => {
+  link.href = GOOGLE_FORM_URL;
+});

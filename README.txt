@@ -14,11 +14,11 @@ Files:
   keep the same filenames and nothing else needs changing.
 
 Before publishing:
-1. Create your Google Form and copy its public responder URL.
-2. Open script.js and replace ADD_YOUR_GOOGLE_FORM_URL_HERE with that URL.
-3. Add your organiser WhatsApp contact if you want one displayed.
-4. Confirm the workshop year/date, venue spelling, timings and fee.
-5. Add your verified UPI QR/payment instructions to the registration flow or Google Form confirmation message.
+1. The Google Form link is already wired in (GOOGLE_FORM_URL in script.js and the
+   Register now buttons in index.html). If the form changes, update it in both places.
+2. Add your organiser WhatsApp contact if you want one displayed.
+3. Confirm the workshop year/date, venue spelling, timings and fee.
+4. Add your verified UPI QR/payment instructions to the registration flow or Google Form confirmation message.
 
 Important:
 - The current page does not store participant responses or process payments itself.
